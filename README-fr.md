@@ -1,5 +1,7 @@
 # Miqat al-Salat
 
+[العربية](README.md) · [Français](README-fr.md) · [English](README-en.md)
+
 Horaires de prière, journal de jeûne, évocations (Dhikr), Qibla et Coran, dans une application Android gratuite qui fonctionne hors ligne. Aucun compte, aucune publicité, aucun pistage, et aucune permission Internet : rien ne quitte le téléphone.
 
 <p align="center">
@@ -25,8 +27,8 @@ Horaires de prière, journal de jeûne, évocations (Dhikr), Qibla et Coran, dan
 
 | Pour | Lire |
 |---|---|
-| Utiliser l'application | Guide utilisateur : [Anglais](user-guide/en.md), [Français](user-guide/fr.md), [العربية](user-guide/ar.md) |
-| Confidentialité | Politique de confidentialité : [Anglais](privacy-policy/en.md), [Français](privacy-policy/fr.md), [العربية](privacy-policy/ar.md) |
+| Utiliser l'application | Guide utilisateur : [العربية](user-guide/ar.md), [Français](user-guide/fr.md), [Anglais](user-guide/en.md) |
+| Confidentialité | Politique de confidentialité : [العربية](privacy-policy/ar.md), [Français](privacy-policy/fr.md), [Anglais](privacy-policy/en.md) |
 
 ## Confidentialité en bref
 

@@ -1,63 +1,52 @@
-# Miqat al-Salat
+# ميقات الصلاة
 
-Prayer times, a fasting log, remembrance, the Qibla and the Quran, in one free Android app that works
-offline. No account, no ads, no analytics, and no internet permission: nothing leaves the phone.
+[العربية](README.md) · [Français](README-fr.md) · [English](README-en.md)
+
+أوقات الصلاة، سجل الصيام، الأذكار، القبلة، والقرآن الكريم في تطبيق أندرويد مجاني يعمل بدون إنترنت. بدون حساب، بدون إعلانات، بدون تتبع، وبدون إذن الإنترنت: لا شيء يغادر الهاتف.
 
 <p align="center">
-  <img src="user-guide/img/home.png" alt="Home" width="190">
-  <img src="user-guide/img/calendar.png" alt="Calendar" width="190">
-  <img src="user-guide/img/dhikr.png" alt="Dhikr" width="190">
-  <img src="user-guide/img/quran-page.png" alt="Quran" width="190">
+  <img src="user-guide/img/ar/home.png" alt="الرئيسية" width="190">
+  <img src="user-guide/img/ar/calendar.png" alt="التقويم" width="190">
+  <img src="user-guide/img/ar/dhikr.png" alt="الأذكار" width="190">
+  <img src="user-guide/img/ar/quran-page.png" alt="القرآن" width="190">
 </p>
 
-## Features
+## الميزات
 
-- **Prayer times** for Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha, from
-  the app's own astronomical calculation. Six methods (including the Moroccan ministry's), standard or Hanafi Asr,
-  elevation, per-prayer minute adjustments and a Hijri date with a correction of up to two days.
-- **Calendar**: a month view with the Hijri dates and the Islamic occasions.
-- **Fasting log and Islamic occasions**: Ramadan with make-up days, Eid, Arafah, Ashura, the White Days and more, with
-  an evening-before reminder.
-- **Alerts**: on-time and lead reminders, one prayer notification that stays until you confirm it, Surah Al-Kahf on Fridays, sound on silent mode with your own audio file, and an alert health
-  check that shows what is blocking notifications and how to fix it.
-- **Tasbih** with a 33 / 33 / 33 / 1 bead ring.
-- **Dhikr**: morning, evening, sleep and after-prayer invocations, the 99 Beautiful Names, Ayat al-Kursi and Surah
-  Al-Kahf.
-- **Quran** reader with search by name or verse (`2:255`), sharing, and English and French translations from
-  QuranEnc.
-- **Qibla** compass and a **home-screen widget** for the next prayer.
-- **English, French and Arabic** (right to left), 13 colour palettes and an automatic dark theme.
+- **أوقات الصلاة** لصلاة الفجر، الشروق، الظهر، العصر، المغرب، العشاء، بناءً على الحسابات الفلكية الخاصة بالتطبيق. يتضمن ست طرق حساب (منها طريقة الوزارة المغربية)، حساب العصر بالطريقة القياسية أو الحنفية، الارتفاع، تعديل الدقائق لكل صلاة على حدة، وتاريخ هجري مع إمكانية تصحيحه لغاية يومين.
+- **التقويم**: عرض الشهر مع التواريخ الهجرية والمناسبات الإسلامية.
+- **سجل الصيام والمناسبات الإسلامية**: رمضان مع أيام القضاء، العيد، عرفة، عاشوراء، الأيام البيض والمزيد، مع تنبيه في ليلة اليوم السابق.
+- **التنبيهات**: تنبيهات في وقت الصلاة وقبلها، إشعار صلاة واحد يبقى حتى تؤكده، تذكير بسورة الكهف يوم الجمعة، صوت في الوضع الصامت مع ملف صوتي من اختيارك، وفحص صحة التنبيهات الذي يوضح ما يمنع الإشعارات وكيفية إصلاحه.
+- **السبحة** بحلقات تسبيح مكونة من 33 / 33 / 33 / 1 خرزة.
+- **الأذكار**: أذكار الصباح والمساء، النوم، أذكار ما بعد الصلاة، الأسماء الحسنى، آية الكرسي، وسورة الكهف.
+- **قارئ القرآن** مع ميزة البحث بالاسم أو الآية (`2:255`)، المشاركة، والترجمات الإنجليزية والفرنسية من موقع QuranEnc.
+- **بوصلة القبلة** و**ودجت للشاشة الرئيسية** تعرض الصلاة القادمة.
+- **اللغات: الإنجليزية، الفرنسية، والعربية** (من اليمين لليسار)، 13 لوحة ألوان، ووضع مظلم تلقائي.
 
-## Documentation
+## الدليـــل
 
-| For | Read |
+| للغرض | اقرأ |
 |---|---|
-| Using the app | User guide: [English](user-guide/en.md), [Français](user-guide/fr.md), [العربية](user-guide/ar.md) |
-| Privacy | Privacy policy: [English](privacy-policy/en.md), [Français](privacy-policy/fr.md), [العربية](privacy-policy/ar.md) |
+| استخدام التطبيق | دليل المستخدم: [العربية](user-guide/ar.md)، [الفرنسية](user-guide/fr.md)، [الإنجليزية](user-guide/en.md) |
+| الخصوصية | سياسة الخصوصية: [العربية](privacy-policy/ar.md)، [الفرنسية](privacy-policy/fr.md)، [الإنجليزية](privacy-policy/en.md) |
 
-## Privacy in short
+## الخصوصية باختصار
 
-Everything the app stores (settings, chosen place, prayer and fasting logs, dhikr and Quran progress) stays on the
-device. The app does not declare the internet permission. Location is optional and used on the device only. See the
-[privacy policy](privacy-policy/en.md) for details.
+كل ما يخزنه التطبيق (الإعدادات، المكان المحدد، سجلات الصلوات والصيام، تقدم الأذكار والقرآن) يبقى بالكامل على جهازك. التطبيق لا يطلب إذن الاتصال بالإنترنت. تحديد الموقع اختياري ويتم استخدامه على الجهاز فقط. راجع [سياسة الخصوصية](privacy-policy/ar.md) لمزيد من التفاصيل.
 
-## Sources and credits
+## المصادر والاعتمادات
 
-- Quran text and page layout: King Fahd Glorious Quran Printing Complex developer platform; in the app, *Sources and
-  licenses* (About) lists each source with its licence.
-- Translations: English `english_saheeh` and French `french_rashid` from [QuranEnc.com](https://quranenc.com),
-  republished unchanged under its terms.
-- Arabic text font: Scheherazade New (SIL Open Font License 1.1).
-- Moroccan prayer-time reference tables: Ministry of Habous and Islamic Affairs (used only to test the calculation).
+- نص القرآن وتخطيط الصفحات: منصة المطورين بمجمع الملك فهد لطباعة المصحف الشريف؛ وفي التطبيق، قسم *المصادر والترخيص* (حول التطبيق) يعرض كل مصدر مع ترخيصه الخاص.
+- الترجمات: الترجمة الإنجليزية `english_saheeh` والفرنسية `french_rashid` من موقع [QuranEnc.com](https://quranenc.com)، وقد أعيد نشرها دون تعديل وفقاً لشروطهم.
+- خط النص العربي: Scheherazade New (برخصة SIL Open Font License 1.1).
+- جداول مرجعية لأوقات الصلاة في المغرب: وزارة الأوقاف والشؤون الإسلامية (تُستخدم فقط لاختبار دقة الحساب).
 
-Prayer times are calculated and may differ slightly from your local mosque; each prayer can be adjusted by a few
-minutes. The French and Arabic wording written for the app should be read by a native speaker before it is relied on.
+يتم حساب أوقات الصلاة وقد تختلف قليلاً عن مسجدك المحلي؛ ويمكن تعديل كل صلاة ببضع دقائق. النصوص الفرنسية والعربية المكتوبة للتطبيق يُفضل مراجعتها من قبل متحدث أصلي للغة قبل الاعتماد عليها كلياً.
 
-## Contact
+## الاتصال
 
-The app's About screen has a "Send feedback" link.
+تحتوي شاشة "حول" في التطبيق على رابط "إرسال ملاحظة".
 
-## License
+## الترخيص
 
-No open-source licence has been chosen for the source code yet, so all rights are reserved. Third-party material keeps
-its own licences, listed above and in the app.
+لم يتم اختيار رخصة مفتوحة المصدر للشفرة البرمجية بعد، لذلك جميع الحقوق محفوظة. تحتفظ المواد التابعة لجهات خارجية برخصها الخاصة، المذكورة أعلاه وفي التطبيق.
