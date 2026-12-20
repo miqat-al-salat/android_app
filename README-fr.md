@@ -43,7 +43,7 @@ Les horaires de prière sont calculés et peuvent différer légèrement de votr
 
 ## Contact
 
-Mounir BENHAJJAJ, [miqatalsalat@gmail.com](mailto:miqatalsalat@gmail.com). L'écran À propos de l'application dispose d'un lien « Envoyer un commentaire ».
+L'écran À propos de l'application dispose d'un lien « Envoyer un commentaire ».
 
 ## Licence
 

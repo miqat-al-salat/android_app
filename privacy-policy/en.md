@@ -1,6 +1,6 @@
 # Miqat al-Salat Privacy Policy
 
-**Last updated: 28 October 2026**
+**Last updated: 20 December 2026**
 
 This policy explains what the Miqat al-Salat app ("the app") does with your information. In short: **Miqat al-Salat does not collect,
 store or share your personal data on any server. Everything the app knows stays on your phone.**
@@ -17,13 +17,13 @@ translations. Prayer times and the Qibla are calculated on your phone from your 
 | Information | Why | Where it goes |
 |---|---|---|
 | **Your location** (approximate or precise), only if you choose "Use my current location" | To calculate prayer times and the Qibla for where you are | Used on your phone. The place you choose (a city, or a position from your phone) is saved in the app's private storage on your phone. It is never sent to the developer. |
-| **A place name**, only when you use your current location | To show "Casablanca" instead of coordinates | Your phone asks the Android location-name service (the system Geocoder, which on most phones is provided by Google) to turn the coordinates into a name. That request is made by the operating system, not by Miqat al-Salat, and is covered by the privacy policy of your phone's maker or Google. If no name is found, the app simply shows the coordinates. |
+| **A place name**, only when you use your current location | To show "Casablanca" instead of coordinates | Your phone asks the Android location-name service (the system Geocoder, which on most phones is provided by Google) to turn the coordinates into a name. That request is made by the operating system, not by Miqat al-Salat, and is covered by the privacy policy of your phone's maker or Google. If no name is found, the app simply shows the coordinates. If you change the app's language, the name is requested again in the new language. |
 | **Your choices**: calculation method, language, theme, time format, prayer-time adjustments, notification options | To remember your settings | Saved on your phone only. |
 | **Your progress**: your dhikr progress, your tasbih count, and your place in the Quran | To show your progress and reminders | Saved on your phone only. |
 | **Your fasting log**: the days you marked as fasted, not fasted or made up, and the number of days you set to make up | To show your fasts and the days left to make up | Saved on your phone only. |
 | **An audio file you choose** (optional), as your alert sound | To play your own sound for prayer alerts | A copy is kept in the app's private storage on your phone; it is not sent anywhere. You can remove it in Settings. |
 | **A fasting log file** you export or import, only when you tap Export or Import | To keep your fasting log or move it to another phone | The file is written to, or read from, the place you pick in your phone's file chooser. The app does not send it anywhere. |
-| **Notifications**: the permission to show prayer alerts | To remind you at prayer times | Alerts are scheduled and shown by your phone. Nothing is sent to a server. |
+| **Notifications, exact alarms and restart**: the permissions to show prayer alerts, to fire them at the exact minute and to re-arm them after the phone restarts | To remind you at prayer times | Alerts are scheduled and shown by your phone. Nothing is sent to a server. |
 
 The app does **not** ask for or use: your name, email address, phone number, contacts, photos, files (except the audio or fasting-log file you pick yourself, see above), microphone,
 camera, calendar, advertising ID or any account. It has **no sign-in**, **no ads**, **no analytics** and **no crash

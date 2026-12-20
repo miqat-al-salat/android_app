@@ -55,7 +55,7 @@ minutes. The French and Arabic wording written for the app should be read by a n
 
 ## Contact
 
-Mounir BENHAJJAJ, [miqatalsalat@gmail.com](mailto:miqatalsalat@gmail.com). The app's About screen has a "Send feedback" link.
+The app's About screen has a "Send feedback" link.
 
 ## License
 

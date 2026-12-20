@@ -1,6 +1,6 @@
 # Politique de confidentialité de Miqat al-Salat
 
-**Dernière mise à jour : 28 octobre 2026**
+**Dernière mise à jour : 20 décembre 2026**
 
 Cette politique explique ce que fait l'application Miqat al-Salat (« l'application ») de vos informations. En bref :
 **Miqat al-Salat ne collecte, ne conserve et ne partage aucune de vos données personnelles sur un serveur. Tout ce que
@@ -19,13 +19,13 @@ chapelet (tasbih) et le Coran avec des traductions. Les horaires de prière et l
 | Information | Pourquoi | Où elle va |
 |---|---|---|
 | **Votre position** (approximative ou précise), uniquement si vous choisissez « Utiliser ma position actuelle » | Pour calculer les horaires de prière et la Qibla là où vous êtes | Utilisée sur votre téléphone. Le lieu choisi (une ville, ou une position donnée par votre téléphone) est enregistré dans l'espace privé de l'application sur votre téléphone. Il n'est jamais envoyé au développeur. |
-| **Un nom de lieu**, uniquement quand vous utilisez votre position actuelle | Pour afficher « Casablanca » plutôt que des coordonnées | Votre téléphone interroge le service Android de noms de lieux (le Geocoder du système, fourni sur la plupart des téléphones par Google) pour transformer les coordonnées en un nom. Cette demande est faite par le système d'exploitation, pas par Miqat al-Salat, et relève de la politique de confidentialité du fabricant de votre téléphone ou de Google. Si aucun nom n'est trouvé, l'application affiche simplement les coordonnées. |
+| **Un nom de lieu**, uniquement quand vous utilisez votre position actuelle | Pour afficher « Casablanca » plutôt que des coordonnées | Votre téléphone interroge le service Android de noms de lieux (le Geocoder du système, fourni sur la plupart des téléphones par Google) pour transformer les coordonnées en un nom. Cette demande est faite par le système d'exploitation, pas par Miqat al-Salat, et relève de la politique de confidentialité du fabricant de votre téléphone ou de Google. Si aucun nom n'est trouvé, l'application affiche simplement les coordonnées. Si vous changez la langue de l'application, le nom est redemandé dans la nouvelle langue. |
 | **Vos choix** : méthode de calcul, langue, thème, format de l'heure, ajustements des horaires, options de notification | Pour mémoriser vos réglages | Enregistrés uniquement sur votre téléphone. |
 | **Votre progression** : vos invocations lues, votre compteur de tasbih et votre position dans le Coran | Pour afficher votre progression et vos rappels | Enregistrés uniquement sur votre téléphone. |
 | **Votre suivi du jeûne** : les jours que vous avez marqués comme jeûnés, non jeûnés ou rattrapés, et le nombre de jours à rattraper que vous avez saisi | Pour afficher vos jeûnes et les jours restant à rattraper | Enregistré uniquement sur votre téléphone. |
 | **Un fichier audio de votre choix** (facultatif), comme son d'alerte | Pour jouer votre propre son lors des alertes de prière | Une copie est gardée dans l'espace privé de l'application sur votre téléphone ; elle n'est envoyée nulle part. Vous pouvez la retirer dans les Réglages. |
 | **Un fichier de suivi du jeûne** que vous exportez ou importez, seulement quand vous touchez Exporter ou Importer | Pour conserver votre suivi du jeûne ou le transférer sur un autre téléphone | Le fichier est écrit à l'endroit, ou lu à l'endroit, que vous choisissez dans le sélecteur de fichiers du téléphone. L'application ne l'envoie nulle part. |
-| **Notifications** : l'autorisation d'afficher les alertes de prière | Pour vous rappeler les heures de prière | Les alertes sont programmées et affichées par votre téléphone. Rien n'est envoyé à un serveur. |
+| **Notifications, alarmes exactes et redémarrage** : les autorisations d'afficher les alertes de prière, de les déclencher à la minute exacte et de les reprogrammer après un redémarrage du téléphone | Pour vous rappeler les heures de prière | Les alertes sont programmées et affichées par votre téléphone. Rien n'est envoyé à un serveur. |
 
 L'application ne demande ni n'utilise **pas** : votre nom, votre adresse e-mail, votre numéro de téléphone, vos contacts,
 vos photos, vos fichiers (hors le fichier audio ou de suivi du jeûne que vous choisissez vous-même, voir ci-dessus), le microphone, l'appareil photo, le calendrier, l'identifiant publicitaire ni aucun compte.
