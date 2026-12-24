@@ -16,10 +16,10 @@
 تبقى بياناتك الشخصية على جهازك، باستثناء خدمات نظام التشغيل والإجراءات التي تبدأها صراحةً، كما هو موضح في [سياسة الخصوصية](privacy-policy/ar.md).
 
 <p align="center">
-  <img src="user-guide/img/home.png" alt="الشاشة الرئيسية لمواقيت الصلاة" width="190">
-  <img src="user-guide/img/calendar.png" alt="التقويم الهجري" width="190">
-  <img src="user-guide/img/dhikr.png" alt="الأذكار والتسبيح" width="190">
-  <img src="user-guide/img/quran-page.png" alt="قارئ القرآن" width="190">
+  <img src="user-guide/img/ar/home.png" alt="الشاشة الرئيسية لمواقيت الصلاة" width="190">
+  <img src="user-guide/img/ar/calendar.png" alt="التقويم الهجري" width="190">
+  <img src="user-guide/img/ar/dhikr.png" alt="الأذكار والتسبيح" width="190">
+  <img src="user-guide/img/ar/quran-page.png" alt="قارئ القرآن" width="190">
 </p>
 
 ## التحميل
