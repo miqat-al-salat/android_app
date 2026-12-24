@@ -16,10 +16,10 @@ Aucun compte. Aucune publicité. Aucune analyse. Aucune autorisation Internet.
 Vos données personnelles restent sur votre appareil, à l'exception des services du système d'exploitation et des actions que vous initiez explicitement, comme l'explique la [politique de confidentialité](privacy-policy/fr.md).
 
 <p align="center">
-  <img src="user-guide/img/home.png" alt="Écran d'accueil des horaires de prière" width="190">
-  <img src="user-guide/img/calendar.png" alt="Calendrier islamique" width="190">
-  <img src="user-guide/img/dhikr.png" alt="Dhikr et évocation" width="190">
-  <img src="user-guide/img/quran-page.png" alt="Lecteur de Coran" width="190">
+  <img src="user-guide/img/fr/home.png" alt="Écran d'accueil des horaires de prière" width="190">
+  <img src="user-guide/img/fr/calendar.png" alt="Calendrier islamique" width="190">
+  <img src="user-guide/img/fr/dhikr.png" alt="Dhikr et évocation" width="190">
+  <img src="user-guide/img/fr/quran-page.png" alt="Lecteur de Coran" width="190">
 </p>
 
 ## Téléchargement
