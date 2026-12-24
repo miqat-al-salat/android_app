@@ -1,68 +1,161 @@
 # Miqat al-Salat
 
-[العربية](README.md) · [Français](README-fr.md) · [English](README-en.md)
+[العربية](README.md) · [Français](README-fr.md)
 
-Prayer times, a fasting log, remembrance, the Qibla and the Quran, in one free Android app that works
-offline. No account, no ads, no analytics, and no internet permission: nothing leaves the phone.
+**A complete Islamic companion for Android, designed to work offline.**
+
+Prayer times, Quran, Dhikr, Qibla, fasting and the Islamic calendar — bringing essential Islamic tools together in one application.
+
+[![Google Play](https://img.shields.io/badge/Google_Play-Download-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.miqatalsalat.app)
+![Version](https://img.shields.io/badge/version-1.0.13-blue)
+![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
+![Languages](https://img.shields.io/badge/languages-EN%20%7C%20FR%20%7C%20AR-purple)
+
+No account. No advertisements. No analytics. No internet permission.
+
+Your personal data stays on your device, with the exception of operating-system services and actions you explicitly initiate, as explained in the [privacy policy](privacy-policy/en.md).
 
 <p align="center">
-  <img src="user-guide/img/home.png" alt="Home" width="190">
-  <img src="user-guide/img/calendar.png" alt="Calendar" width="190">
-  <img src="user-guide/img/dhikr.png" alt="Dhikr" width="190">
-  <img src="user-guide/img/quran-page.png" alt="Quran" width="190">
+  <img src="user-guide/img/home.png" alt="Prayer times home screen" width="190">
+  <img src="user-guide/img/calendar.png" alt="Islamic calendar" width="190">
+  <img src="user-guide/img/dhikr.png" alt="Dhikr and remembrance" width="190">
+  <img src="user-guide/img/quran-page.png" alt="Quran reader" width="190">
 </p>
+
+## Download
+
+Miqat al-Salat is available on Google Play.
+
+[**Download Miqat al-Salat on Google Play**](https://play.google.com/store/apps/details?id=com.miqatalsalat.app)
+
+### Compatibility
+
+- Platform: Android
+- Minimum Android version: Android 8.0 (API 26)
+- Current version: 1.0.13
+- Package: `com.miqatalsalat.app`
+- Languages: English, French and Arabic
 
 ## Features
 
-- **Prayer times** for Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha, from
-  the app's own astronomical calculation. Six methods (including the Moroccan ministry's), standard or Hanafi Asr,
-  elevation, per-prayer minute adjustments and a Hijri date with a correction of up to two days.
-- **Calendar**: a month view with the Hijri dates and the Islamic occasions, and a **monthly schedule** (Gregorian or
-  Hijri) to share as an image or a PDF.
-- **Fasting log and Islamic occasions**: Ramadan with make-up days, Eid, Arafah, Ashura, the White Days and more, with
-  an evening-before reminder.
-- **Alerts**: on-time and lead reminders, one prayer notification that stays until you confirm it, Surah Al-Kahf on Fridays, sound on silent mode with your own audio file, and an alert health
-  check that shows what is blocking notifications and how to fix it. Optional: short supplications after each prayer, and
-  a silent mode for the Friday prayer.
-- **Tasbih** with a 33 / 33 / 33 / 1 bead ring, and a free counter with your own phrase and number.
-- **Dhikr**: morning, evening, sleep and after-prayer invocations, the 99 Beautiful Names, Ayat al-Kursi and Surah
-  Al-Kahf.
-- **Quran** reader by surah, juz or hizb, with search by name or verse (`2:255`), read marks, a stopping point, bookmarks, a reading plan, sharing,
-  and English and French translations from QuranEnc.
-- **Qibla** compass, two **home-screen widgets**, and the day's times on the **lock screen** (optional).
-- **Backup**: settings, place, Quran marks and fasting log in one file, to keep or move to another phone.
-- **English, French and Arabic** (right to left), 13 colour palettes and an automatic dark theme.
+### Prayer and worship
+
+- **Prayer times:** Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha, calculated locally using the app's astronomical calculations. Six calculation methods, including the Moroccan Ministry of Habous and Islamic Affairs reference method, standard or Hanafi Asr, elevation, individual prayer-time adjustments and Hijri date correction of up to two days.
+- **Qibla:** Compass indicating the direction of the Kaaba.
+- **Tasbih:** Traditional 33 / 33 / 33 / 1 bead ring and a customizable counter with your own phrase and target.
+- **Dhikr:** Morning, evening, sleep and after-prayer invocations, the 99 Beautiful Names, Ayat al-Kursi and Surah Al-Kahf.
+
+### Quran
+
+- Read by surah, juz or hizb.
+- Search by surah name or verse reference (for example, `2:255`).
+- Reading progress, stopping point and bookmarks.
+- Personal reading plan.
+- Share Quran content.
+- English and French translations from QuranEnc.
+
+### Islamic calendar and fasting
+
+- Monthly calendar with Gregorian and Hijri dates.
+- Islamic occasions and important dates.
+- Monthly prayer schedules in Gregorian or Hijri format, shareable as images or PDFs.
+- Fasting log for Ramadan, make-up days, Eid, Arafah, Ashura, the White Days and other occasions.
+- Optional reminders on the evening before relevant occasions.
+
+### Notifications and reminders
+
+- Prayer-time notifications and advance reminders.
+- Persistent prayer notification that stays until confirmed.
+- Friday Surah Al-Kahf reminder.
+- Custom alert sounds using your own audio file, including optional sound behavior when the phone is silent.
+- Optional supplications after each prayer.
+- Optional silent mode for Friday prayer.
+- Notification health check to identify blocked alerts and explain how to fix them.
+
+### Home-screen and lock-screen features
+
+- Two home-screen widgets.
+- Optional display of the day's prayer times on the lock screen.
+
+### Personalization and data management
+
+- English, French and Arabic, including right-to-left Arabic support.
+- 13 colour palettes.
+- Automatic dark theme.
+- Backup and restoration of settings, location, Tasbih counts, Quran progress and fasting records.
+
+## Privacy by design
+
+Miqat al-Salat is designed to keep your personal information on your device.
+
+- No user accounts or registration.
+- No advertisements or analytics.
+- No crash reporting or third-party tracking code.
+- No Android `INTERNET` permission.
+- Location is optional and requested only when you choose to use your current location.
+- Prayer times and Qibla calculations are performed locally.
+- Settings, fasting records, Dhikr and Quran progress are stored in the app's private storage.
+
+**An important technical detail:** When you use your current location, Android's Geocoder service may request a place name from an external service to display a city instead of coordinates. This request is handled by the operating system, not by the app itself.
+
+Android device backups may also include app data if you have enabled system backups.
+
+You can read the complete [Privacy Policy](privacy-policy/en.md) for details.
+
+## Permissions
+
+The application requests Android permissions required for its features.
+
+| Permission | Purpose |
+|---|---|
+| `ACCESS_COARSE_LOCATION` | Optional approximate location. |
+| `ACCESS_FINE_LOCATION` | Optional precise location. |
+| `POST_NOTIFICATIONS` | Display prayer reminders and other notifications. |
+| `SCHEDULE_EXACT_ALARM` | Schedule notifications at their intended times. |
+| `RECEIVE_BOOT_COMPLETED` | Restore scheduled alerts after device restart. |
+| `ACCESS_NOTIFICATION_POLICY` | Optional Do Not Disturb functionality for Friday silent mode. |
+
+The application also declares:
+
+- `com.android.vending.CHECK_LICENSE` — Google Play licensing-related permission.
+- `com.miqatalsalat.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION` — Internal permission associated with dynamically registered broadcast receivers.
+
+Some permissions and special accesses require explicit user approval through Android settings.
 
 ## Documentation
 
-| For | Read |
-|---|---|
-| Using the app | User guide: [العربية](user-guide/ar.md), [Français](user-guide/fr.md), [English](user-guide/en.md) |
-| Privacy | Privacy policy: [العربية](privacy-policy/ar.md), [Français](privacy-policy/fr.md), [English](privacy-policy/en.md) |
+| Resource | Arabic | French | English |
+|---|---|---|---|
+| User guide | [العربية](user-guide/ar.md) | [Français](user-guide/fr.md) | [English](user-guide/en.md) |
+| Privacy policy | [العربية](privacy-policy/ar.md) | [Français](privacy-policy/fr.md) | [English](privacy-policy/en.md) |
 
-## Privacy in short
+## Prayer-time accuracy and religious guidance
 
-Everything the app stores (settings, chosen place, fasting log, dhikr and Quran progress) stays on the
-device. The app does not declare the internet permission. Location is optional and used on the device only. See the
-[privacy policy](privacy-policy/en.md) for details.
+Prayer times are calculated locally using astronomical methods. Results may differ slightly from local mosque schedules or official announcements. Each prayer time can be adjusted individually.
+
+The Moroccan Ministry of Habous and Islamic Affairs reference tables are used to test the calculations; this does not imply official endorsement or certification of the application.
+
+Hijri dates and Islamic occasions may also vary according to local moon-sighting practices.
+
+The application is a practical tool and does not replace guidance from qualified religious authorities.
 
 ## Sources and credits
 
-- Quran text and page layout: King Fahd Glorious Quran Printing Complex developer platform; in the app, *Sources and
-  licenses* (About) lists each source with its licence.
-- Translations: English `english_saheeh` and French `french_rashid` from [QuranEnc.com](https://quranenc.com),
-  republished unchanged under its terms.
-- Arabic text font: Scheherazade New (SIL Open Font License 1.1).
-- Moroccan prayer-time reference tables: Ministry of Habous and Islamic Affairs (used only to test the calculation).
+- **Quran text and page layout:** King Fahd Glorious Quran Printing Complex developer platform. The app's *Sources and licenses* screen, accessible from About, lists individual sources and their licences.
+- **English Quran translation:** `english_saheeh` from QuranEnc, by Noor International Center.
+- **French Quran translation:** `french_rashid` from QuranEnc, by Rachid Maach.
+- **Quran translations:** [QuranEnc.com](https://quranenc.com), reproduced unchanged under its applicable terms.
+- **Arabic text font:** Scheherazade New, distributed under the SIL Open Font License 1.1.
+- **Prayer-time reference:** Moroccan Ministry of Habous and Islamic Affairs reference tables, used for calculation testing.
 
-Prayer times are calculated and may differ slightly from your local mosque; each prayer can be adjusted by a few
-minutes. The French and Arabic wording written for the app should be read by a native speaker before it is relied on.
+Third-party content remains subject to its respective licences and attribution requirements.
 
-## Contact
+## Contact and feedback
 
-The app's About screen has a "Send feedback" link.
+For questions, suggestions or bug reports, use the **Send feedback** link in the application's About screen.
 
-## License
+## Licence
 
-No open-source licence has been chosen for the source code yet, so all rights are reserved. Third-party material keeps
-its own licences, listed above and in the app.
+The Miqat al-Salat application source code is proprietary. All rights are reserved by the author.
+
+No open-source licence has been granted for the source code. Third-party materials remain subject to their respective licences, listed above and in the application.
