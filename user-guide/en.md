@@ -31,7 +31,7 @@ The first tab shows what matters now: the time, the date (with the Hijri date un
 - When a prayer starts you get one notification. Each new one replaces the one before it, so only one is ever on screen.
 - The notification of a prayer stays until you tap **I prayed**, tap the notification, or open the app on Home; if Home is already open when it arrives, it goes away after a few seconds. Nothing is recorded: it is only a reminder.
 - Tap the **bell** to choose whether that prayer gives an alert.
-- Sunrise and the reminder before a prayer are ordinary notifications that you can swipe away.
+- The reminder before prayer is a standard notification that you can remove by swiping.
 
 ## Calendar
 
@@ -51,7 +51,6 @@ The app marks these dates of the Islamic calendar: Ramadan, Eid al-Fitr, Eid al-
 
 - On **Ramadan** days the Home card shows the day number with **I fasted** and **Did not fast**. A day not fasted is added to the days you owe.
 - On recommended days (Arafah, Ashura, White Days) the card offers **I fasted**.
-- On the Eids and the three days after Eid al-Adha, the card says fasting is not permitted and offers nothing to record.
 - When you owe days, **I made up a day** records one on any ordinary day and lowers the count.
 - After you tap, the card shows your answer in place of the buttons. Tap **Undo** to change it. Future days cannot be recorded.
 - In the Calendar, **Adjust** lets you add days owed from earlier years (or remove some).

@@ -31,7 +31,7 @@ Le premier onglet montre l'essentiel : l'heure, la date (avec la date hégirienn
 - Quand une prière commence, vous recevez une seule notification. Chaque nouvelle remplace la précédente : il n'y en a jamais qu'une à l'écran.
 - La notification d'une prière reste affichée jusqu'à ce que vous touchiez **J'ai prié**, touchiez la notification ou ouvriez l'accueil de l'application ; si l'accueil est déjà ouvert à son arrivée, elle disparaît après quelques secondes. Rien n'est enregistré : c'est un simple rappel.
 - Touchez la **cloche** pour choisir si cette prière déclenche une alerte.
-- Le lever du soleil et le rappel avant une prière sont des notifications ordinaires que vous pouvez faire glisser.
+- Le rappel avant la prière est une notification ordinaire que vous pouvez supprimer en faisant glisser.
 
 ## Calendrier
 
@@ -51,7 +51,6 @@ L'application marque ces dates du calendrier islamique : Ramadan, Aïd el-Fitr, 
 
 - Les jours de **Ramadan**, la carte d'Accueil affiche le numéro du jour avec **J'ai jeûné** et **Non jeûné**. Un jour non jeûné s'ajoute aux jours à rattraper.
 - Les jours recommandés (Arafat, Achoura, jours blancs), la carte propose **J'ai jeûné**.
-- Les jours des deux Aïds et les trois jours qui suivent l'Aïd el-Adha, la carte indique que le jeûne n'est pas permis et ne propose rien à enregistrer.
 - Quand vous avez des jours à rattraper, **J'ai rattrapé un jour** en enregistre un sur n'importe quel jour ordinaire et diminue le compteur.
 - Après votre réponse, la carte l'affiche à la place des boutons. Touchez **Annuler** pour la modifier. Les jours à venir ne peuvent pas être enregistrés.
 - Dans le Calendrier, **Ajuster** permet d'ajouter des jours dus des années précédentes (ou d'en retirer).
