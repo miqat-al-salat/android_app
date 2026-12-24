@@ -1,80 +1,167 @@
+
 # Miqat al-Salat Privacy Policy
 
 **Last updated: 23 December 2026**
 
-This policy explains what the Miqat al-Salat app ("the app") does with your information. In short: **Miqat al-Salat does not collect,
-store or share your personal data on any server. Everything the app knows stays on your phone.**
+This policy explains how the Miqat al-Salat Android application ("the app") handles information.
 
-**Developer and contact:** Mounir BENHAJJAJ, miqatalsalat@gmail.com.
+**Miqat al-Salat does not operate its own servers to collect, store or share your personal data.** Your settings, reading progress, fasting records and other app data are stored locally on your device.
+
+There are a few important exceptions and distinctions:
+- When you use your current location, Android's Geocoder service may process your coordinates through an external service to obtain a readable place name.
+- Android system backups may include app data if you have enabled device backups.
+- Files you export or share are handled by the destination you select.
+
+This policy explains these situations and how your information is handled.
+
+**Application:** Miqat al-Salat  
+**Android package:** `com.miqatalsalat.app`  
+**Developer:** Mounir BENHAJJAJ  
+**Contact:** miqatalsalat@gmail.com
 
 ## 1. What the app does
 
-Miqat al-Salat shows prayer times, the Qibla direction, remembrance texts (dhikr), a prayer-bead counter and the Quran with
-translations. Prayer times and the Qibla are calculated on your phone from your location.
+Miqat al-Salat provides prayer times, Qibla direction, remembrance texts (dhikr), a prayer-bead counter, the Quran with translations, an Islamic calendar and fasting records.
+
+Prayer times and the Qibla direction are calculated locally on your device using your selected location and calculation settings.
+
+The app does not require an account or registration.
 
 ## 2. Information the app uses
 
-| Information | Why | Where it goes |
-|---|---|---|
-| **Your location** (approximate or precise), only if you choose "Use my current location" | To calculate prayer times and the Qibla for where you are | Used on your phone. The place you choose (a city, or a position from your phone) is saved in the app's private storage on your phone. It is never sent to the developer. The app also compares your phone's time zone with the place's, to tell you when you may be travelling. |
-| **A place name**, only when you use your current location | To show "Casablanca" instead of coordinates | Your phone asks the Android location-name service (the system Geocoder, which on most phones is provided by Google) to turn the coordinates into a name. That request is made by the operating system, not by Miqat al-Salat, and is covered by the privacy policy of your phone's maker or Google. If no name is found, the app simply shows the coordinates. The name is asked for once in each of the app's three languages and kept on your phone, so changing the language needs no new request; a name that could not be found is tried again when the app starts. |
-| **Your choices**: calculation method, language, theme, time format, prayer-time adjustments, notification options | To remember your settings | Saved on your phone only. |
-| **Your progress**: your dhikr progress, your tasbih counts and the phrase you write for them, and in the Quran your place, read marks, bookmarks and reading plan | To show your progress and reminders | Saved on your phone only. |
-| **Your fasting log**: the days you marked as fasted, not fasted or made up, and the number of days you set to make up | To show your fasts and the days left to make up | Saved on your phone only. |
-| **An audio file you choose** (optional), as your alert sound | To play your own sound for prayer alerts | A copy is kept in the app's private storage on your phone; it is not sent anywhere. You can remove it in Settings. |
-| **A backup file** you save or restore (your settings, chosen place, tasbih counts, Quran marks, bookmarks and reading plan, and fasting log), or a file with the fasting log alone, only when you tap those buttons | To keep your data or move it to another phone | The file is written to, or read from, the place you pick in your phone's file chooser. The app does not send it anywhere. |
-| **Notifications, exact alarms and restart**: the permissions to show prayer alerts, to fire them at the exact minute and to re-arm them after the phone restarts | To remind you at prayer times | Alerts are scheduled and shown by your phone. Nothing is sent to a server. |
-| **"Do Not Disturb" access** (optional), only if you switch on silent mode for the Friday prayer | To silence your phone and bring the sound back afterwards | Used on your phone only. The app does not read your notifications. |
+The following table explains what information the app uses, why it is needed and how it is handled.
 
-The app does **not** ask for or use: your name, email address, phone number, contacts, photos, files (except the audio or backup file you pick yourself, see above), microphone,
-camera, calendar, advertising ID or any account. It has **no sign-in**, **no ads**, **no analytics** and **no crash
-reporting**, and it does not include third-party tracking code. The app does not have the Android internet permission,
-so it cannot send data over the internet by itself.
+| Information | Why it is used | How it is handled |
+|---|---|---|
+| **Your location** (approximate or precise), only when you choose "Use my current location" | To calculate prayer times and the Qibla for your location | Used by the app on your device. Your selected city or location is saved in the app's private storage. It is not sent to the developer. |
+| **A place name**, when you use your current location | To display a readable place name instead of coordinates | Android's Geocoder service may process the coordinates through an external service to obtain a place name. This is handled by the Android system service, not by a server operated by the app developer. |
+| **Your settings**, including calculation method, language, theme, time format, prayer-time adjustments and notification options | To remember your preferences | Stored locally on your device. |
+| **Your progress**, including dhikr progress, tasbih counts and phrases, Quran reading position, read marks, bookmarks and reading plan | To preserve your progress and support reminders | Stored locally on your device. |
+| **Your fasting log**, including days marked as fasted, not fasted or made up, and the number of days you need to make up | To track your fasting records | Stored locally on your device. |
+| **An audio file you choose**, optionally, for prayer alerts | To play your own alert sound | A copy is stored in the app's private storage. It is not sent to the developer or an app server. You can remove it in Settings. |
+| **Backup files** you export or restore | To preserve your information or move it to another device | Files are written to or read from the location you select using Android's file chooser. The app does not send these files to the developer. |
+| **Notification and alarm settings** | To schedule prayer alerts and reminders, including after a device restart | Managed locally through Android's notification and alarm systems. |
+| **Do Not Disturb access**, optionally, when you enable Friday silent mode | To silence your phone and restore its previous sound behavior afterwards | Used locally on your device. The app does not read your notifications. |
+
+The app does not ask for or use your name, email address, phone number, contacts, microphone, camera, calendar, advertising ID or user accounts.
+
+The app has:
+- No sign-in or registration.
+- No advertisements.
+- No analytics.
+- No crash-reporting service.
+- No third-party tracking code.
+- No Android `INTERNET` permission.
+
+The absence of the Android `INTERNET` permission means the app itself cannot make ordinary internet connections to send your information to its own servers. However, Android system services may perform their own network operations, as explained in this policy.
 
 ## 3. Location
 
-Location is optional. You can pick a city from the list instead, and the app works fully without any location
-permission. If you allow location, the app asks your phone for your position **only when you tap "Use my current
-location"**, not in the background. You can allow "approximate" or "precise" location. You can turn the permission off at
-any time in your phone's settings; the place you saved stays until you choose another.
+Location access is optional.
 
-## 4. Sharing
+You can select a city manually and use the app without granting location permission.
 
-We do not sell, rent or share your information with anyone. The only data that leaves your phone is the place-name
-request described in section 2, made by Android on your behalf.
+If you choose **"Use my current location"**, Android provides an approximate or precise location depending on the permission you grant and your device settings. The app uses this location to calculate prayer times and the Qibla.
 
-## 5. Where the data is kept, and deleting it
+The app requests your position when you explicitly choose to use your current location. It does not request continuous background location updates.
 
-Your information is stored only in the app's private storage on your phone. Android may include this private storage
-(for example your fasting log) in your own device backup to your Google account if you have backups turned on; that backup
-is under your control and your Google account settings. To delete everything, clear the app's data in your phone's
-settings (Settings > Apps > Miqat al-Salat > Storage > Clear data) or uninstall the app. Because the developer holds no copy of
-your data, there is nothing to delete on a server.
+You can revoke location permission at any time through your phone's settings. The previously selected place remains saved in the app until you choose another location or clear the app's data.
+
+### Android Geocoder service
+
+To display a readable place name instead of coordinates, the app may use Android's Geocoder service.
+
+Geocoder is an Android system service whose implementation depends on the device. It may contact an external service to resolve coordinates into a place name.
+
+This request is handled by the Android system service rather than by a server operated by the app developer. Its processing is subject to the applicable privacy practices of the device manufacturer or Geocoder service provider.
+
+The app requests a place name once for each of its three supported languages and stores the result locally. This allows the app to reuse the name when you change the language. If a place name cannot be found, the app displays the coordinates and may try again when it starts.
+
+## 4. Sharing and external services
+
+The developer does not sell, rent or share your personal app data with third parties.
+
+The app does not operate an external server that receives your settings, location history, Quran progress, fasting records or other personal app data.
+
+However, certain actions and system services may involve other providers:
+
+- **Android Geocoder:** May process your coordinates when you request a readable place name.
+- **Android device backups:** May include app data if you have enabled system backups.
+- **Exported or shared files:** Are handled by the storage location, application or recipient you choose.
+- **External websites:** If you open a web address from the app, your browser connects to that website, which has its own privacy policy.
+
+These services are not operated by the Miqat al-Salat developer. Their handling of information is governed by their respective privacy policies and settings.
+
+## 5. Where your data is stored and how to delete it
+
+The app stores its settings and personal records in its private storage on your device.
+
+Android may include app-private data in your device backup, for example, if you have enabled backups associated with your Google account. The availability and handling of these backups depend on your Android version, device configuration and backup settings.
+
+You can delete the app's local data by using your phone's settings:
+
+**Settings → Apps → Miqat al-Salat → Storage → Clear data**
+
+You can also uninstall the app.
+
+Clearing app data or uninstalling the app removes its local data, but does not necessarily delete:
+- Copies already included in Android device backups.
+- Backup files you previously exported.
+- Copies of files stored or shared through other applications or services.
+
+These copies must be managed separately through the relevant system, storage or service settings.
+
+Because the developer does not maintain a server-side copy of your app data, there is no developer-held copy to delete.
 
 ## 6. Content from other sources
 
-The app includes the text of the Quran, translations published by QuranEnc.com (English by Noor International Center,
-French by Rachid Maach) and the Scheherazade New font from SIL Global. This content is stored inside the app. The
-"Sources and licenses" screen lists each source with its version. If you tap a web address there, your phone's browser
-opens that site, which has its own privacy policy.
+The app includes Quran text, translations published by QuranEnc.com and the Scheherazade New font from SIL Global.
+
+The English Quran translation is by Noor International Center, and the French translation is by Rachid Maach.
+
+This content is bundled with the application and stored on your device.
+
+The app's **"Sources and licenses"** screen lists the individual sources and their applicable versions and licences.
+
+If you open an external website from the app, your phone's browser accesses that website. Its own privacy policy applies to that visit.
 
 ## 7. Children
 
-Miqat al-Salat is a general-audience app and is not directed at children. It collects no personal information from anyone,
-including children.
+Miqat al-Salat is a general-audience application and is not specifically directed at children.
+
+The app does not require an account or ask users to provide personal profile information. Its handling of location and other information is described in this policy.
 
 ## 8. Security
 
-Because your data stays on your phone, its safety depends on your phone's own protection (screen lock, system updates).
-The app does not transmit your data, which removes the main risk.
+App data is stored in the application's private storage on your device.
 
-## 9. Your rights
+Its security also depends on your device's protection, including:
+- Your screen lock and device access settings.
+- Operating-system and security updates.
+- Your device backup configuration.
+- The physical security of your device.
 
-Since the developer does not hold any personal data about you, there is nothing to access, correct or delete on our side.
-You control what is on your phone as described above. If you have a question about this policy, write to the contact
-address at the top.
+The app does not operate a server that receives your personal app data. However, no method of electronic storage or data handling can guarantee absolute security.
+
+You should protect your device and any backup files you export.
+
+## 9. Your privacy rights
+
+The developer does not maintain a server-side database containing your personal app data.
+
+You can manage your locally stored information by changing your app settings, clearing app data or uninstalling the application.
+
+Information handled by Android system services, device backups, external websites or other applications is subject to the relevant provider's privacy policy and controls.
+
+If you have questions about this policy or how the app handles information, contact:
+
+**Mounir BENHAJJAJ**  
+**Email:** miqatalsalat@gmail.com
 
 ## 10. Changes to this policy
 
-If the app changes in a way that affects this policy (for example, if a feature would send data off your phone), this
-page will be updated and the date at the top will change before that version is released.
+This policy may be updated if the app's features, permissions or information-handling practices change.
+
+If a new feature introduces data processing that affects this policy, the policy will be updated to explain the change. The date at the beginning of the document will also be revised.
+
+The latest version of this policy should be made available through the app's official privacy-policy page.
